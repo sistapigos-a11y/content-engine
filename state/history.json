@@ -38,7 +38,8 @@
     "The Revenge of Nico Paz",
     "Sam Houser",
     "Jamal Musiala's Decision That Haunted English Football",
-    "The Lapsus$ Teenage Hacker Syndicate"
+    "The Lapsus$ Teenage Hacker Syndicate",
+    "Marc Márquez's Impossible Comeback"
   ],
   "published": [
     {
@@ -384,6 +385,15 @@
       "job": "run-44952876530",
       "topic": "The Lapsus$ Teenage Hacker Syndicate",
       "format": "mystery",
+      "links": {
+        "en": {},
+        "es": {}
+      }
+    },
+    {
+      "job": "run-45034251092",
+      "topic": "Marc Márquez's Impossible Comeback",
+      "format": "trending_person",
       "links": {
         "en": {},
         "es": {}
