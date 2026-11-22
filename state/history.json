@@ -39,7 +39,8 @@
     "Sam Houser",
     "Jamal Musiala's Decision That Haunted English Football",
     "The Lapsus$ Teenage Hacker Syndicate",
-    "Marc Márquez's Impossible Comeback"
+    "Marc Márquez's Impossible Comeback",
+    "The 2000 Spanish Paralympic Basketball Scandal"
   ],
   "published": [
     {
@@ -394,6 +395,15 @@
       "job": "run-45034251092",
       "topic": "Marc Márquez's Impossible Comeback",
       "format": "trending_person",
+      "links": {
+        "en": {},
+        "es": {}
+      }
+    },
+    {
+      "job": "run-45074581814",
+      "topic": "The 2000 Spanish Paralympic Basketball Scandal",
+      "format": "mystery",
       "links": {
         "en": {},
         "es": {}
