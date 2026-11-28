@@ -42,7 +42,8 @@
     "Marc Márquez's Impossible Comeback",
     "The 2000 Spanish Paralympic Basketball Scandal",
     "The unprecedented rise of 13-year-old cricket prodigy Vaibhav Sooryavanshi, the youngest ever IPL million-dollar signing.",
-    "Joe Milton's Long Journey from Benched Meme to NFL Starter"
+    "Joe Milton's Long Journey from Benched Meme to NFL Starter",
+    "The 1963 Kidnapping of Alfredo Di Stéfano"
   ],
   "published": [
     {
@@ -424,6 +425,15 @@
       "job": "run-46161024291",
       "topic": "Joe Milton's Long Journey from Benched Meme to NFL Starter",
       "format": "trending_person",
+      "links": {
+        "en": {},
+        "es": {}
+      }
+    },
+    {
+      "job": "run-46196950922",
+      "topic": "The 1963 Kidnapping of Alfredo Di Stéfano",
+      "format": "mystery",
       "links": {
         "en": {},
         "es": {}
