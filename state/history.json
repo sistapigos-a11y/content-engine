@@ -44,7 +44,8 @@
     "The unprecedented rise of 13-year-old cricket prodigy Vaibhav Sooryavanshi, the youngest ever IPL million-dollar signing.",
     "Joe Milton's Long Journey from Benched Meme to NFL Starter",
     "The 1963 Kidnapping of Alfredo Di Stéfano",
-    "Bronson Reed's path from being fired to WWE's most feared monster"
+    "Bronson Reed's path from being fired to WWE's most feared monster",
+    "The 1987 Max Headroom Signal Hijacking"
   ],
   "published": [
     {
@@ -444,6 +445,15 @@
       "job": "run-46319345978",
       "topic": "Bronson Reed's path from being fired to WWE's most feared monster",
       "format": "trending_person",
+      "links": {
+        "en": {},
+        "es": {}
+      }
+    },
+    {
+      "job": "run-46495461303",
+      "topic": "The 1987 Max Headroom Signal Hijacking",
+      "format": "mystery",
       "links": {
         "en": {},
         "es": {}
