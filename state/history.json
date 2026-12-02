@@ -45,7 +45,8 @@
     "Joe Milton's Long Journey from Benched Meme to NFL Starter",
     "The 1963 Kidnapping of Alfredo Di Stéfano",
     "Bronson Reed's path from being fired to WWE's most feared monster",
-    "The 1987 Max Headroom Signal Hijacking"
+    "The 1987 Max Headroom Signal Hijacking",
+    "The Disappearance of the Boy of Somosierra (El Niño de Somosierra)"
   ],
   "published": [
     {
@@ -453,6 +454,15 @@
     {
       "job": "run-46495461303",
       "topic": "The 1987 Max Headroom Signal Hijacking",
+      "format": "mystery",
+      "links": {
+        "en": {},
+        "es": {}
+      }
+    },
+    {
+      "job": "run-46799031690",
+      "topic": "The Disappearance of the Boy of Somosierra (El Niño de Somosierra)",
       "format": "mystery",
       "links": {
         "en": {},
