@@ -46,7 +46,8 @@
     "The 1963 Kidnapping of Alfredo Di Stéfano",
     "Bronson Reed's path from being fired to WWE's most feared monster",
     "The 1987 Max Headroom Signal Hijacking",
-    "The Disappearance of the Boy of Somosierra (El Niño de Somosierra)"
+    "The Disappearance of the Boy of Somosierra (El Niño de Somosierra)",
+    "Warren Buffett"
   ],
   "published": [
     {
@@ -464,6 +465,15 @@
       "job": "run-46799031690",
       "topic": "The Disappearance of the Boy of Somosierra (El Niño de Somosierra)",
       "format": "mystery",
+      "links": {
+        "en": {},
+        "es": {}
+      }
+    },
+    {
+      "job": "run-47060586196",
+      "topic": "Warren Buffett",
+      "format": "trending_person",
       "links": {
         "en": {},
         "es": {}
