@@ -47,7 +47,8 @@
     "Bronson Reed's path from being fired to WWE's most feared monster",
     "The 1987 Max Headroom Signal Hijacking",
     "The Disappearance of the Boy of Somosierra (El Niño de Somosierra)",
-    "Warren Buffett"
+    "Warren Buffett",
+    "Ricky Hatton's Meteoric Rise, Vegas Meltdown, and Fight for His Life"
   ],
   "published": [
     {
@@ -473,6 +474,15 @@
     {
       "job": "run-47060586196",
       "topic": "Warren Buffett",
+      "format": "trending_person",
+      "links": {
+        "en": {},
+        "es": {}
+      }
+    },
+    {
+      "job": "run-47301960084",
+      "topic": "Ricky Hatton's Meteoric Rise, Vegas Meltdown, and Fight for His Life",
       "format": "trending_person",
       "links": {
         "en": {},
