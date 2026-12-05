@@ -50,7 +50,8 @@
     "Warren Buffett",
     "Ricky Hatton's Meteoric Rise, Vegas Meltdown, and Fight for His Life",
     "The $4.5 Billion Bitfinex Heist and the Fall of Razzlekhan",
-    "The Impossible Rise of Rinku Singh"
+    "The Impossible Rise of Rinku Singh",
+    "The Disgrace of Gijón"
   ],
   "published": [
     {
@@ -504,6 +505,15 @@
       "job": "run-47538041265",
       "topic": "The Impossible Rise of Rinku Singh",
       "format": "trending_person",
+      "links": {
+        "en": {},
+        "es": {}
+      }
+    },
+    {
+      "job": "run-47578476559",
+      "topic": "The Disgrace of Gijón",
+      "format": "mystery",
       "links": {
         "en": {},
         "es": {}
