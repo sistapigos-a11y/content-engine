@@ -48,7 +48,8 @@
     "The 1987 Max Headroom Signal Hijacking",
     "The Disappearance of the Boy of Somosierra (El Niño de Somosierra)",
     "Warren Buffett",
-    "Ricky Hatton's Meteoric Rise, Vegas Meltdown, and Fight for His Life"
+    "Ricky Hatton's Meteoric Rise, Vegas Meltdown, and Fight for His Life",
+    "The $4.5 Billion Bitfinex Heist and the Fall of Razzlekhan"
   ],
   "published": [
     {
@@ -484,6 +485,15 @@
       "job": "run-47301960084",
       "topic": "Ricky Hatton's Meteoric Rise, Vegas Meltdown, and Fight for His Life",
       "format": "trending_person",
+      "links": {
+        "en": {},
+        "es": {}
+      }
+    },
+    {
+      "job": "run-47445812878",
+      "topic": "The $4.5 Billion Bitfinex Heist and the Fall of Razzlekhan",
+      "format": "mystery",
       "links": {
         "en": {},
         "es": {}
