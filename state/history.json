@@ -49,7 +49,8 @@
     "The Disappearance of the Boy of Somosierra (El Niño de Somosierra)",
     "Warren Buffett",
     "Ricky Hatton's Meteoric Rise, Vegas Meltdown, and Fight for His Life",
-    "The $4.5 Billion Bitfinex Heist and the Fall of Razzlekhan"
+    "The $4.5 Billion Bitfinex Heist and the Fall of Razzlekhan",
+    "The Impossible Rise of Rinku Singh"
   ],
   "published": [
     {
@@ -494,6 +495,15 @@
       "job": "run-47445812878",
       "topic": "The $4.5 Billion Bitfinex Heist and the Fall of Razzlekhan",
       "format": "mystery",
+      "links": {
+        "en": {},
+        "es": {}
+      }
+    },
+    {
+      "job": "run-47538041265",
+      "topic": "The Impossible Rise of Rinku Singh",
+      "format": "trending_person",
       "links": {
         "en": {},
         "es": {}
