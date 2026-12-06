@@ -51,7 +51,8 @@
     "Ricky Hatton's Meteoric Rise, Vegas Meltdown, and Fight for His Life",
     "The $4.5 Billion Bitfinex Heist and the Fall of Razzlekhan",
     "The Impossible Rise of Rinku Singh",
-    "The Disgrace of Gijón"
+    "The Disgrace of Gijón",
+    "Israel Adesanya's Defiant Final Chapter in the UFC"
   ],
   "published": [
     {
@@ -514,6 +515,15 @@
       "job": "run-47578476559",
       "topic": "The Disgrace of Gijón",
       "format": "mystery",
+      "links": {
+        "en": {},
+        "es": {}
+      }
+    },
+    {
+      "job": "run-47668976100",
+      "topic": "Israel Adesanya's Defiant Final Chapter in the UFC",
+      "format": "trending_person",
       "links": {
         "en": {},
         "es": {}
