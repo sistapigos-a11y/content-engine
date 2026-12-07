@@ -52,7 +52,8 @@
     "The $4.5 Billion Bitfinex Heist and the Fall of Razzlekhan",
     "The Impossible Rise of Rinku Singh",
     "The Disgrace of Gijón",
-    "Israel Adesanya's Defiant Final Chapter in the UFC"
+    "Israel Adesanya's Defiant Final Chapter in the UFC",
+    "The 20-Year Grind of Alan Ritchson"
   ],
   "published": [
     {
@@ -523,6 +524,15 @@
     {
       "job": "run-47668976100",
       "topic": "Israel Adesanya's Defiant Final Chapter in the UFC",
+      "format": "trending_person",
+      "links": {
+        "en": {},
+        "es": {}
+      }
+    },
+    {
+      "job": "run-47712363195",
+      "topic": "The 20-Year Grind of Alan Ritchson",
       "format": "trending_person",
       "links": {
         "en": {},
