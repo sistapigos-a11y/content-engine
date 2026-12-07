@@ -53,7 +53,8 @@
     "The Impossible Rise of Rinku Singh",
     "The Disgrace of Gijón",
     "Israel Adesanya's Defiant Final Chapter in the UFC",
-    "The 20-Year Grind of Alan Ritchson"
+    "The 20-Year Grind of Alan Ritchson",
+    "How Sharky Built a YouTube Empire From Nothing"
   ],
   "published": [
     {
@@ -533,6 +534,15 @@
     {
       "job": "run-47712363195",
       "topic": "The 20-Year Grind of Alan Ritchson",
+      "format": "trending_person",
+      "links": {
+        "en": {},
+        "es": {}
+      }
+    },
+    {
+      "job": "run-47904593881",
+      "topic": "How Sharky Built a YouTube Empire From Nothing",
       "format": "trending_person",
       "links": {
         "en": {},
