@@ -54,7 +54,8 @@
     "The Disgrace of Gijón",
     "Israel Adesanya's Defiant Final Chapter in the UFC",
     "The 20-Year Grind of Alan Ritchson",
-    "How Sharky Built a YouTube Empire From Nothing"
+    "How Sharky Built a YouTube Empire From Nothing",
+    "The High-Stakes Gamble of Arda Güler at Real Madrid"
   ],
   "published": [
     {
@@ -543,6 +544,15 @@
     {
       "job": "run-47904593881",
       "topic": "How Sharky Built a YouTube Empire From Nothing",
+      "format": "trending_person",
+      "links": {
+        "en": {},
+        "es": {}
+      }
+    },
+    {
+      "job": "run-48407544533",
+      "topic": "The High-Stakes Gamble of Arda Güler at Real Madrid",
       "format": "trending_person",
       "links": {
         "en": {},
