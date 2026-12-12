@@ -56,7 +56,8 @@
     "The 20-Year Grind of Alan Ritchson",
     "How Sharky Built a YouTube Empire From Nothing",
     "The High-Stakes Gamble of Arda Güler at Real Madrid",
-    "Christian Eriksen's Miraculous Return to Top-Flight Football"
+    "Christian Eriksen's Miraculous Return to Top-Flight Football",
+    "The Resurrection of Tyson Fury"
   ],
   "published": [
     {
@@ -563,6 +564,15 @@
     {
       "job": "run-48668398964",
       "topic": "Christian Eriksen's Miraculous Return to Top-Flight Football",
+      "format": "trending_person",
+      "links": {
+        "en": {},
+        "es": {}
+      }
+    },
+    {
+      "job": "run-48900052138",
+      "topic": "The Resurrection of Tyson Fury",
       "format": "trending_person",
       "links": {
         "en": {},
