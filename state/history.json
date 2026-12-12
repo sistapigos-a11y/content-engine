@@ -57,7 +57,8 @@
     "How Sharky Built a YouTube Empire From Nothing",
     "The High-Stakes Gamble of Arda Güler at Real Madrid",
     "Christian Eriksen's Miraculous Return to Top-Flight Football",
-    "The Resurrection of Tyson Fury"
+    "The Resurrection of Tyson Fury",
+    "Juliane Koepcke: Falling Two Miles into the Amazon"
   ],
   "published": [
     {
@@ -574,6 +575,15 @@
       "job": "run-48900052138",
       "topic": "The Resurrection of Tyson Fury",
       "format": "trending_person",
+      "links": {
+        "en": {},
+        "es": {}
+      }
+    },
+    {
+      "job": "run-49034275370",
+      "topic": "Juliane Koepcke: Falling Two Miles into the Amazon",
+      "format": "mystery",
       "links": {
         "en": {},
         "es": {}
