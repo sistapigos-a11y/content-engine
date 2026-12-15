@@ -58,7 +58,8 @@
     "The High-Stakes Gamble of Arda Güler at Real Madrid",
     "Christian Eriksen's Miraculous Return to Top-Flight Football",
     "The Resurrection of Tyson Fury",
-    "Juliane Koepcke: Falling Two Miles into the Amazon"
+    "Juliane Koepcke: Falling Two Miles into the Amazon",
+    "The 5-Day Notice Gamble That Made Diego Lopes a UFC Superstar"
   ],
   "published": [
     {
@@ -584,6 +585,15 @@
       "job": "run-49034275370",
       "topic": "Juliane Koepcke: Falling Two Miles into the Amazon",
       "format": "mystery",
+      "links": {
+        "en": {},
+        "es": {}
+      }
+    },
+    {
+      "job": "run-49443933463",
+      "topic": "The 5-Day Notice Gamble That Made Diego Lopes a UFC Superstar",
+      "format": "trending_person",
       "links": {
         "en": {},
         "es": {}
