@@ -60,7 +60,8 @@
     "The Resurrection of Tyson Fury",
     "Juliane Koepcke: Falling Two Miles into the Amazon",
     "The 5-Day Notice Gamble That Made Diego Lopes a UFC Superstar",
-    "Operation Olympic Games and the Stuxnet Cyber Weapon"
+    "Operation Olympic Games and the Stuxnet Cyber Weapon",
+    "The Billion-Dollar Bangladesh Bank Cyber Heist"
   ],
   "published": [
     {
@@ -603,6 +604,15 @@
     {
       "job": "run-50152142846",
       "topic": "Operation Olympic Games and the Stuxnet Cyber Weapon",
+      "format": "mystery",
+      "links": {
+        "en": {},
+        "es": {}
+      }
+    },
+    {
+      "job": "run-50300070037",
+      "topic": "The Billion-Dollar Bangladesh Bank Cyber Heist",
       "format": "mystery",
       "links": {
         "en": {},
