@@ -63,7 +63,8 @@
     "Operation Olympic Games and the Stuxnet Cyber Weapon",
     "The Billion-Dollar Bangladesh Bank Cyber Heist",
     "Robert Downey Jr.'s Villainous Return",
-    "Brock Purdy's Defiance of the 'Mr. Irrelevant' Label"
+    "Brock Purdy's Defiance of the 'Mr. Irrelevant' Label",
+    "James Marsden's 24-Year Redemption"
   ],
   "published": [
     {
@@ -633,6 +634,15 @@
     {
       "job": "run-50487348806",
       "topic": "Brock Purdy's Defiance of the 'Mr. Irrelevant' Label",
+      "format": "trending_person",
+      "links": {
+        "en": {},
+        "es": {}
+      }
+    },
+    {
+      "job": "run-50532286714",
+      "topic": "James Marsden's 24-Year Redemption",
       "format": "trending_person",
       "links": {
         "en": {},
