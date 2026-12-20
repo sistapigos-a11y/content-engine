@@ -65,7 +65,8 @@
     "Robert Downey Jr.'s Villainous Return",
     "Brock Purdy's Defiance of the 'Mr. Irrelevant' Label",
     "James Marsden's 24-Year Redemption",
-    "Curt Cignetti's Improbable Transformation of Indiana Football"
+    "Curt Cignetti's Improbable Transformation of Indiana Football",
+    "The 1978 World Cup 6-0 Conspiracy"
   ],
   "published": [
     {
@@ -654,6 +655,15 @@
       "job": "run-50625786655",
       "topic": "Curt Cignetti's Improbable Transformation of Indiana Football",
       "format": "trending_person",
+      "links": {
+        "en": {},
+        "es": {}
+      }
+    },
+    {
+      "job": "run-50673896807",
+      "topic": "The 1978 World Cup 6-0 Conspiracy",
+      "format": "mystery",
       "links": {
         "en": {},
         "es": {}
