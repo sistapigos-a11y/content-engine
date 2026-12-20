@@ -64,7 +64,8 @@
     "The Billion-Dollar Bangladesh Bank Cyber Heist",
     "Robert Downey Jr.'s Villainous Return",
     "Brock Purdy's Defiance of the 'Mr. Irrelevant' Label",
-    "James Marsden's 24-Year Redemption"
+    "James Marsden's 24-Year Redemption",
+    "Curt Cignetti's Improbable Transformation of Indiana Football"
   ],
   "published": [
     {
@@ -643,6 +644,15 @@
     {
       "job": "run-50532286714",
       "topic": "James Marsden's 24-Year Redemption",
+      "format": "trending_person",
+      "links": {
+        "en": {},
+        "es": {}
+      }
+    },
+    {
+      "job": "run-50625786655",
+      "topic": "Curt Cignetti's Improbable Transformation of Indiana Football",
       "format": "trending_person",
       "links": {
         "en": {},
