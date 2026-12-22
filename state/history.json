@@ -67,7 +67,8 @@
     "James Marsden's 24-Year Redemption",
     "Curt Cignetti's Improbable Transformation of Indiana Football",
     "The 1978 World Cup 6-0 Conspiracy",
-    "The Relentless Rise of Josh Allen"
+    "The Relentless Rise of Josh Allen",
+    "The Revenge of Jared Goff"
   ],
   "published": [
     {
@@ -673,6 +674,15 @@
     {
       "job": "run-50921243611",
       "topic": "The Relentless Rise of Josh Allen",
+      "format": "trending_person",
+      "links": {
+        "en": {},
+        "es": {}
+      }
+    },
+    {
+      "job": "run-51175307476",
+      "topic": "The Revenge of Jared Goff",
       "format": "trending_person",
       "links": {
         "en": {},
