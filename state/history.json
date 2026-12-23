@@ -69,7 +69,8 @@
     "The 1978 World Cup 6-0 Conspiracy",
     "The Relentless Rise of Josh Allen",
     "The Revenge of Jared Goff",
-    "The Terrifying Secret of Zaire’s 1974 World Cup Team"
+    "The Terrifying Secret of Zaire’s 1974 World Cup Team",
+    "The Revenge of Saquon Barkley"
   ],
   "published": [
     {
@@ -694,6 +695,15 @@
       "job": "run-51350089656",
       "topic": "The Terrifying Secret of Zaire’s 1974 World Cup Team",
       "format": "mystery",
+      "links": {
+        "en": {},
+        "es": {}
+      }
+    },
+    {
+      "job": "run-51441194134",
+      "topic": "The Revenge of Saquon Barkley",
+      "format": "trending_person",
       "links": {
         "en": {},
         "es": {}
