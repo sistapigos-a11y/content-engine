@@ -70,7 +70,8 @@
     "The Relentless Rise of Josh Allen",
     "The Revenge of Jared Goff",
     "The Terrifying Secret of Zaire’s 1974 World Cup Team",
-    "The Revenge of Saquon Barkley"
+    "The Revenge of Saquon Barkley",
+    "Clint Eastwood"
   ],
   "published": [
     {
@@ -703,6 +704,15 @@
     {
       "job": "run-51441194134",
       "topic": "The Revenge of Saquon Barkley",
+      "format": "trending_person",
+      "links": {
+        "en": {},
+        "es": {}
+      }
+    },
+    {
+      "job": "run-51668959624",
+      "topic": "Clint Eastwood",
       "format": "trending_person",
       "links": {
         "en": {},
