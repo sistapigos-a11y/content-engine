@@ -72,7 +72,8 @@
     "The Terrifying Secret of Zaire’s 1974 World Cup Team",
     "The Revenge of Saquon Barkley",
     "Clint Eastwood",
-    "Marcus Hutchins and the Accidental Halting of WannaCry"
+    "Marcus Hutchins and the Accidental Halting of WannaCry",
+    "The Psychological Warfare of Cédric Doumbé"
   ],
   "published": [
     {
@@ -724,6 +725,15 @@
       "job": "run-51849822205",
       "topic": "Marcus Hutchins and the Accidental Halting of WannaCry",
       "format": "mystery",
+      "links": {
+        "en": {},
+        "es": {}
+      }
+    },
+    {
+      "job": "run-51953973068",
+      "topic": "The Psychological Warfare of Cédric Doumbé",
+      "format": "trending_person",
       "links": {
         "en": {},
         "es": {}
