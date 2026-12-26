@@ -73,7 +73,8 @@
     "The Revenge of Saquon Barkley",
     "Clint Eastwood",
     "Marcus Hutchins and the Accidental Halting of WannaCry",
-    "The Psychological Warfare of Cédric Doumbé"
+    "The Psychological Warfare of Cédric Doumbé",
+    "Macaulay Culkin"
   ],
   "published": [
     {
@@ -733,6 +734,15 @@
     {
       "job": "run-51953973068",
       "topic": "The Psychological Warfare of Cédric Doumbé",
+      "format": "trending_person",
+      "links": {
+        "en": {},
+        "es": {}
+      }
+    },
+    {
+      "job": "run-52002184273",
+      "topic": "Macaulay Culkin",
       "format": "trending_person",
       "links": {
         "en": {},
