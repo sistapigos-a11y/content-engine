@@ -74,7 +74,8 @@
     "Clint Eastwood",
     "Marcus Hutchins and the Accidental Halting of WannaCry",
     "The Psychological Warfare of Cédric Doumbé",
-    "Macaulay Culkin"
+    "Macaulay Culkin",
+    "The Exile of J.K. Rowling"
   ],
   "published": [
     {
@@ -743,6 +744,15 @@
     {
       "job": "run-52002184273",
       "topic": "Macaulay Culkin",
+      "format": "trending_person",
+      "links": {
+        "en": {},
+        "es": {}
+      }
+    },
+    {
+      "job": "run-52168895240",
+      "topic": "The Exile of J.K. Rowling",
       "format": "trending_person",
       "links": {
         "en": {},
