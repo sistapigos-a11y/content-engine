@@ -75,7 +75,8 @@
     "Marcus Hutchins and the Accidental Halting of WannaCry",
     "The Psychological Warfare of Cédric Doumbé",
     "Macaulay Culkin",
-    "The Exile of J.K. Rowling"
+    "The Exile of J.K. Rowling",
+    "The Relentless Rise of Beau Greaves"
   ],
   "published": [
     {
@@ -753,6 +754,15 @@
     {
       "job": "run-52168895240",
       "topic": "The Exile of J.K. Rowling",
+      "format": "trending_person",
+      "links": {
+        "en": {},
+        "es": {}
+      }
+    },
+    {
+      "job": "run-52341719734",
+      "topic": "The Relentless Rise of Beau Greaves",
       "format": "trending_person",
       "links": {
         "en": {},
