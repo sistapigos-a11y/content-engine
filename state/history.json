@@ -76,7 +76,8 @@
     "The Psychological Warfare of Cédric Doumbé",
     "Macaulay Culkin",
     "The Exile of J.K. Rowling",
-    "The Relentless Rise of Beau Greaves"
+    "The Relentless Rise of Beau Greaves",
+    "Julián Quiñones: The Striker Who Conquered Mexican Football Against All Odds"
   ],
   "published": [
     {
@@ -763,6 +764,15 @@
     {
       "job": "run-52341719734",
       "topic": "The Relentless Rise of Beau Greaves",
+      "format": "trending_person",
+      "links": {
+        "en": {},
+        "es": {}
+      }
+    },
+    {
+      "job": "run-52770395045",
+      "topic": "Julián Quiñones: The Striker Who Conquered Mexican Football Against All Odds",
       "format": "trending_person",
       "links": {
         "en": {},
