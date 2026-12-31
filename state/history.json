@@ -77,7 +77,8 @@
     "Macaulay Culkin",
     "The Exile of J.K. Rowling",
     "The Relentless Rise of Beau Greaves",
-    "Julián Quiñones: The Striker Who Conquered Mexican Football Against All Odds"
+    "Julián Quiñones: The Striker Who Conquered Mexican Football Against All Odds",
+    "The 1973 Chile vs. USSR Ghost Match"
   ],
   "published": [
     {
@@ -774,6 +775,15 @@
       "job": "run-52770395045",
       "topic": "Julián Quiñones: The Striker Who Conquered Mexican Football Against All Odds",
       "format": "trending_person",
+      "links": {
+        "en": {},
+        "es": {}
+      }
+    },
+    {
+      "job": "run-52983863946",
+      "topic": "The 1973 Chile vs. USSR Ghost Match",
+      "format": "mystery",
       "links": {
         "en": {},
         "es": {}
